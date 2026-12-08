@@ -82,9 +82,12 @@
   background-color: var(--color-surface);
 }
 
+.form-field input:focus,
+.form-field textarea:focus,
 .form-field input:focus-visible,
 .form-field textarea:focus-visible {
   border-color: var(--color-primary);
+  box-shadow: 0 0 0 0.2rem rgba(47, 111, 98, 0.25);
 }
 
 .form-status {
