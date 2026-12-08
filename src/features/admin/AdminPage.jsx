@@ -296,8 +296,8 @@ export default function AdminPage({ user }) {
     if (items.length === 0) {
       return <Empty text="No hay citas para esta selección. Puedes crear una nueva atención." />;
     }
-    return <div className="admin-table-scroll">
-    <table className="admin-table">
+    return <div className="admin-table-scroll table-responsive">
+    <table className="admin-table table table-hover align-middle">
       <thead>
         <tr>
           <th scope="col">Mascota / dueño</th>
@@ -407,8 +407,8 @@ export default function AdminPage({ user }) {
               {ROLES.map(role => <option key={role}>{role}</option>)}
             </select>
           </div>
-          {users.length ? <div className="admin-table-scroll">
-            <table className="admin-table">
+          {users.length ? <div className="admin-table-scroll table-responsive">
+            <table className="admin-table table table-hover align-middle">
               <thead>
                 <tr>
                   <th scope="col">Usuario</th>
